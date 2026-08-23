@@ -1,0 +1,10 @@
+# ninja log v6
+5	619	7765976965575734	CMakeFiles/batchTerminator.dir/src/ProcessEnumerator.cpp.obj	a5f0304abe5cc48e
+3	620	7765976965555735	CMakeFiles/batchTerminator.dir/src/Config.cpp.obj	b3a0d3665d8ee05f
+6	628	7765976965585735	CMakeFiles/batchTerminator.dir/src/ProcessInfo.cpp.obj	1921bda2fb424b44
+3	382	7766036102061942	CMakeFiles/batchTerminator.dir/src/main.cpp.obj	7148507d50b702ae
+5	763	7766032105774325	CMakeFiles/batchTerminator.dir/src/Watchdog.cpp.obj	2d98efd483cf2037
+456	535	7766043125308220	batchTerminator.exe	9611f21c5932a407
+4	735	7765976965565735	CMakeFiles/batchTerminator.dir/src/Logger.cpp.obj	3df10ec5ad936b23
+10	791	7765976965615734	CMakeFiles/batchTerminator.dir/src/Utils.cpp.obj	bb15ebe2cbc66ab
+3	456	7766043120776564	CMakeFiles/batchTerminator.dir/src/ConsoleRenderer.cpp.obj	42699fed1367a700
