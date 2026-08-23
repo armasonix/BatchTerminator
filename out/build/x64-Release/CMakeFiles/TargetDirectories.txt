@@ -1,3 +1,0 @@
-D:/Workspace/aaStudio/Code/App/batchTerminator/out/build/x64-Release/CMakeFiles/batchTerminator.dir
-D:/Workspace/aaStudio/Code/App/batchTerminator/out/build/x64-Release/CMakeFiles/edit_cache.dir
-D:/Workspace/aaStudio/Code/App/batchTerminator/out/build/x64-Release/CMakeFiles/rebuild_cache.dir
